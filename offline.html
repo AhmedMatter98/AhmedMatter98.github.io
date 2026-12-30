@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline | Ahmed Matter Portfolio</title>
+    <meta name="description" content="You are currently offline.">
+    <meta name="author" content="Ahmed Matter">
+    <meta name="theme-color" content="#0B0D14">
+    <link rel="canonical" href="https://ahmedmatter98.github.io/offline.html">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ahmedmatter98.github.io/offline.html">
+    <meta property="og:title" content="Offline | Ahmed Matter Portfolio">
+    <meta property="og:description" content="You are currently offline.">
+    <meta property="og:image" content="https://ahmedmatter98.github.io/images/Matter.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Offline | Ahmed Matter Portfolio">
+    <meta name="twitter:description" content="You are currently offline.">
+
+    <!-- PWA Manifest & Icon -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="images/icon-192.png">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+
+    <!-- Performance: Preconnect Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons & Scroll Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Core & Page Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    
+</head>
+<body data-theme="dark" lang="en" data-default-lang="en">
+    <!-- Skip to Main Content (Accessibility) -->
+    <a href="#main-content" class="skip-link">
+        <span class="lang-en">Skip to main content</span>
+        <span class="lang-ar">تخطّي إلى المحتوى الرئيسي</span>
+    </a>
+
+    <!-- Offline Notification Banner -->
+    <div id="offline-banner" class="offline-banner" role="status" aria-live="polite">
+        <i class="fas fa-wifi"></i>
+        <span class="lang-en">You are currently offline — cached pages remain available.</span>
+        <span class="lang-ar">أنت غير متصل بالإنترنت حالياً — الصفحات المحفوظة تعمل بشكل طبيعي.</span>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Data Nodes Background -->
+    <div id="particles-js"></div>
+
+    <!-- Floating Social Icons -->
+    <div class="floating-socials" aria-label="Social Links">
+        <a href="https://linkedin.com/in/ahmedmatter98" target="_blank" rel="noopener" class="social-icon linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/AhmedMatter98" target="_blank" rel="noopener" class="social-icon github" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://wa.me/201228607239" target="_blank" rel="noopener" class="social-icon whatsapp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.youtube.com/@Ahmed_Matter" target="_blank" rel="noopener" class="social-icon youtube" title="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <!-- Shared Multi-Page Navbar -->
+    <nav class="navbar" aria-label="Primary Navigation">
+        <a href="index.html" class="logo">Ahmed<span> Matter</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="lang-en">Home</a><a href="index.html" class="lang-ar">الرئيسية</a></li>
+            <li><a href="projects.html" class="lang-en">Projects</a><a href="projects.html" class="lang-ar">المشاريع</a></li>
+            <li>
+                <a href="diploma.html" class="nav-diploma-pill lang-en"><i class="fas fa-graduation-cap"></i> Excel Diploma</a>
+                <a href="diploma.html" class="nav-diploma-pill lang-ar"><i class="fas fa-graduation-cap"></i> دبلومة Excel</a>
+            </li>
+            <li><a href="about.html" class="lang-en">About & Certs</a><a href="about.html" class="lang-ar">عني والشهادات</a></li>
+            <li><a href="contact.html" class="lang-en">Contact</a><a href="contact.html" class="lang-ar">تواصل</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button id="pwa-install-btn" class="pwa-install-btn" style="display:none;" title="Install App">
+                <i class="fas fa-download"></i>
+                <span class="lang-en">Install</span>
+                <span class="lang-ar">تثبيت</span>
+            </button>
+            <button id="theme-toggle" title="Toggle Theme" aria-label="Toggle Dark/Light Mode"><i class="fas fa-moon"></i></button>
+            <button id="lang-toggle" title="Switch Language">عربي</button>
+            <button class="menu-btn" aria-label="Open Navigation Menu"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+    <main id="main-content" style="min-height: 75vh; display:flex; align-items:center; justify-content:center; padding: 120px 7% 60px;">
+        <div class="final-cta-box" style="max-width:620px; width:100%;">
+            <span class="page-hero-badge"><i class="fas fa-wifi"></i> OFFLINE</span>
+            <h2 class="lang-en">You're Currently Offline</h2>
+            <h2 class="lang-ar">أنت غير متصل بالإنترنت حالياً</h2>
+            <p class="lang-en">Cached pages remain available. Reconnect to view live Power BI embeds or submit forms.</p>
+            <p class="lang-ar">الصفحات المحفوظة متاحة للتصفح، وعند عودة الاتصال يمكنك استعراض لوحات Power BI الحية.</p>
+            <div class="btn-group">
+                <a href="index.html" class="btn"><span class="lang-en">Go to Home</span><span class="lang-ar">العودة للرئيسية</span></a>
+                <a href="diploma.html" class="btn btn-outline"><span class="lang-en">Excel Diploma</span><span class="lang-ar">دبلومة Excel</span></a>
+            </div>
+        </div>
+    </main>
+    <!-- Multi-Page Site Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Ahmed<span> Matter</span></a>
+                <p class="lang-en">Financial Data Analyst, Business Intelligence Developer & Practical Excel Instructor. Transforming raw numbers into executive decisions.</p>
+                <p class="lang-ar">محلل بيانات مالية، مطور ذكاء أعمال (BI)، ومدرب إكسيل عملي. أحوّل الأرقام الخام إلى قرارات تنفيذية واضحة.</p>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com/in/ahmedmatter98" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/AhmedMatter98" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://wa.me/201228607239" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.youtube.com/@Ahmed_Matter" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="lang-en">Navigation</h4>
+                <h4 class="lang-ar">روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a></li>
+                    <li><a href="projects.html"><span class="lang-en">Projects & Case Studies</span><span class="lang-ar">المشاريع ودراسات الحالة</span></a></li>
+                    <li><a href="diploma.html"><span class="lang-en">Matter Retail Excel Diploma</span><span class="lang-ar">دبلومة الإكسيل العملي (Matter Retail)</span></a></li>
+                    <li><a href="about.html"><span class="lang-en">About, Experience & Certs</span><span class="lang-ar">عني والخبرات والشهادات</span></a></li>
+                    <li><a href="contact.html"><span class="lang-en">Contact & Feedback</span><span class="lang-ar">التواصل والتقييم</span></a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="lang-en">Direct Contact</h4>
+                <h4 class="lang-ar">تواصل مباشر</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/201228607239" target="_blank" rel="noopener">+20 1228607239</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:ahmedmatter.ba@gmail.com">ahmedmatter.ba@gmail.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> <span class="lang-en">Ismailia, Egypt</span><span class="lang-ar">الإسماعيلية، مصر</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="lang-en">&copy; 2026 Ahmed Matter. All Rights Reserved. Fast PWA — works offline after first visit.</p>
+            <p class="lang-ar">&copy; 2026 م. أحمد مطر. جميع الحقوق محفوظة. الموقع سريع ويعمل دون إنترنت بعد أول زيارة.</p>
+        </div>
+        <button id="back-to-top" title="Go to top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    </footer>
+
+    <!-- Floating Data Quotes Widget -->
+    <div class="quote-widget-container">
+        <button id="toggle-quote-btn" class="toggle-quote-btn" title="Data Insights" aria-label="Toggle Data Insights">
+            <i class="fas fa-lightbulb"></i>
+        </button>
+        <div id="quote-popup" class="quote-popup">
+            <button id="close-quote-btn" class="close-quote-btn" aria-label="Close Quote">&times;</button>
+            <i class="fas fa-quote-left quote-icon-popup"></i>
+            <div class="quote-content-popup">
+                <p id="popup-text" class="popup-text"></p>
+                <h4 id="popup-author" class="popup-author"></h4>
+                <div class="popup-example">
+                    <strong id="popup-label"></strong>
+                    <span id="popup-example-text"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

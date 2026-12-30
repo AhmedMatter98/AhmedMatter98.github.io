@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About, Experience & Certificates | Ahmed Matter</title>
+    <meta name="description" content="Learn about Ahmed Matter's background in Accounting, Business Intelligence, Data Analytics, verified certificates from Microsoft, CFI, IBM, Meta, and University of Michigan.">
+    <meta name="author" content="Ahmed Matter">
+    <meta name="theme-color" content="#0B0D14">
+    <link rel="canonical" href="https://ahmedmatter98.github.io/about.html">
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ahmedmatter98.github.io/about.html">
+    <meta property="og:title" content="About, Experience & Certificates | Ahmed Matter">
+    <meta property="og:description" content="Learn about Ahmed Matter's background in Accounting, Business Intelligence, Data Analytics, verified certificates from Microsoft, CFI, IBM, Meta, and University of Michigan.">
+    <meta property="og:image" content="https://ahmedmatter98.github.io/images/Matter.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About, Experience & Certificates | Ahmed Matter">
+    <meta name="twitter:description" content="Learn about Ahmed Matter's background in Accounting, Business Intelligence, Data Analytics, verified certificates from Microsoft, CFI, IBM, Meta, and University of Michigan.">
+
+    <!-- PWA Manifest & Icon -->
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" href="images/icon-192.png">
+    <link rel="apple-touch-icon" href="images/icon-192.png">
+
+    <!-- Performance: Preconnect Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons & Scroll Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Core & Page Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+    
+</head>
+<body data-theme="dark" lang="en" data-default-lang="en">
+    <!-- Skip to Main Content (Accessibility) -->
+    <a href="#main-content" class="skip-link">
+        <span class="lang-en">Skip to main content</span>
+        <span class="lang-ar">تخطّي إلى المحتوى الرئيسي</span>
+    </a>
+
+    <!-- Offline Notification Banner -->
+    <div id="offline-banner" class="offline-banner" role="status" aria-live="polite">
+        <i class="fas fa-wifi"></i>
+        <span class="lang-en">You are currently offline — cached pages remain available.</span>
+        <span class="lang-ar">أنت غير متصل بالإنترنت حالياً — الصفحات المحفوظة تعمل بشكل طبيعي.</span>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Data Nodes Background -->
+    <div id="particles-js"></div>
+
+    <!-- Floating Social Icons -->
+    <div class="floating-socials" aria-label="Social Links">
+        <a href="https://linkedin.com/in/ahmedmatter98" target="_blank" rel="noopener" class="social-icon linkedin" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/AhmedMatter98" target="_blank" rel="noopener" class="social-icon github" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://wa.me/201228607239" target="_blank" rel="noopener" class="social-icon whatsapp" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.youtube.com/@Ahmed_Matter" target="_blank" rel="noopener" class="social-icon youtube" title="YouTube"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <!-- Shared Multi-Page Navbar -->
+    <nav class="navbar" aria-label="Primary Navigation">
+        <a href="index.html" class="logo">Ahmed<span> Matter</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="lang-en">Home</a><a href="index.html" class="lang-ar">الرئيسية</a></li>
+            <li><a href="projects.html" class="lang-en">Projects</a><a href="projects.html" class="lang-ar">المشاريع</a></li>
+            <li>
+                <a href="diploma.html" class="nav-diploma-pill lang-en"><i class="fas fa-graduation-cap"></i> Excel Diploma</a>
+                <a href="diploma.html" class="nav-diploma-pill lang-ar"><i class="fas fa-graduation-cap"></i> دبلومة Excel</a>
+            </li>
+            <li><a href="about.html" class="lang-en active-nav">About & Certs</a><a href="about.html" class="lang-ar active-nav">عني والشهادات</a></li>
+            <li><a href="contact.html" class="lang-en">Contact</a><a href="contact.html" class="lang-ar">تواصل</a></li>
+        </ul>
+        <div class="nav-controls">
+            <button id="pwa-install-btn" class="pwa-install-btn" style="display:none;" title="Install App">
+                <i class="fas fa-download"></i>
+                <span class="lang-en">Install</span>
+                <span class="lang-ar">تثبيت</span>
+            </button>
+            <button id="theme-toggle" title="Toggle Theme" aria-label="Toggle Dark/Light Mode"><i class="fas fa-moon"></i></button>
+            <button id="lang-toggle" title="Switch Language">عربي</button>
+            <button class="menu-btn" aria-label="Open Navigation Menu"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <header class="page-hero">
+            <span class="page-hero-badge">
+                <i class="fas fa-user-tie"></i>
+                <span class="lang-en">Background · Tech Stack · Credentials</span>
+                <span class="lang-ar">الخبرة العملية · المهارات · الشهادات المعتمدة</span>
+            </span>
+            <h1><span class="lang-en">About <span>Ahmed Matter</span></span><span class="lang-ar">نبذة عن <span>أحمد مطر</span></span></h1>
+            <p class="lang-en">Bridging financial accounting discipline with modern BI engineering, Python analytics, and practical hands-on Excel training.</p>
+            <p class="lang-ar">الربط بين دقة المحاسبة المالية وهندسة ذكاء الأعمال الحديثة وتحليل البيانات ببايثون وتدريب الإكسيل العملي.</p>
+        </header>
+
+        <!-- Biography -->
+        <section style="padding-top: 25px;">
+            <div class="about-container" data-aos="fade-up">
+                <div class="about-bio">
+                    <div class="bio-block">
+                        <h4><i class="fas fa-user-tie"></i> <span class="lang-en">Who I Am</span><span class="lang-ar">من أنا</span></h4>
+                        <p class="lang-en">With a solid background combining accounting and data analytics, I help businesses make sense of their numbers. I specialize in building automated reporting systems and interactive dashboards that save time, reduce errors, and make decision-making much easier for management.</p>
+                        <p class="lang-ar">بخلفية قوية تجمع بين المحاسبة وتحليل البيانات، أساعد الشركات على فهم أرقامها بسهولة. أتخصص في بناء أنظمة تقارير مؤتمتة ولوحات تحكم تفاعلية توفر الوقت، وتقلل الأخطاء، وتجعل اتخاذ القرارات أسهل بكثير للإدارة.</p>
+                    </div>
+                    <div class="bio-block">
+                        <h4><i class="fas fa-laptop-code"></i> <span class="lang-en">What I Do</span><span class="lang-ar">ما أقدمه</span></h4>
+                        <p class="lang-en">I manage the entire data journey—from cleaning raw data to building advanced predictive models. My technical toolkit includes <span class="highlight">Excel, Power Query, SQL, Python, Power BI, Data Modeling, and Machine Learning (ML)</span>, allowing me to deliver complete, reliable, and high-quality data solutions.</p>
+                        <p class="lang-ar">أدير رحلة البيانات بالكامل؛ بدءاً من تنظيف البيانات الخام وصولاً إلى بناء نماذج تنبؤية متقدمة. أعتمد في عملي على أدوات مثل <span class="highlight">Excel, Power Query, SQL, Python, Power BI, Data Modeling, وتعلم الآلة (ML)</span> لتقديم حلول بيانات متكاملة وموثوقة.</p>
+                    </div>
+                </div>
+                <div style="text-align:center;">
+                    <a href="docs/Ahmed_Matter_DataAnalyst.pdf" download class="btn">
+                        <i class="fas fa-download"></i>
+                        <span class="lang-en">Download Full CV (PDF)</span>
+                        <span class="lang-ar">تحميل السيرة الذاتية (PDF)</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Skills -->
+        <section id="skills">
+            <h2 class="heading" data-aos="fade-up"><span class="lang-en">Technical <span>Skills</span></span><span class="lang-ar">أهم <span>المهارات التقنية</span></span></h2>
+            <div class="skills-grid" data-aos="fade-up">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-file-excel"></i></div>
+                    <div class="skill-info">
+                        <h4>Excel</h4>
+                        <p class="lang-en">Advanced Functions, Financial Modeling & VBA Automation</p>
+                        <p class="lang-ar">دوال متقدمة، نمذجة مالية، وأتمتة باستخدام VBA</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-filter"></i></div>
+                    <div class="skill-info">
+                        <h4>Power Query</h4>
+                        <p class="lang-en">Data Cleaning, M Language, Transformation & ETL</p>
+                        <p class="lang-ar">تنظيف وتحويل البيانات وبناء مسارات ETL</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <div class="skill-info">
+                        <h4>SQL</h4>
+                        <p class="lang-en">Complex Querying, MySQL, Azure SQL & SQL Server</p>
+                        <p class="lang-ar">استعلامات متقدمة وإدارة قواعد البيانات</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <div class="skill-info">
+                        <h4>Python</h4>
+                        <p class="lang-en">Pandas, NumPy, Matplotlib, Seaborn & Scikit-Learn</p>
+                        <p class="lang-ar">تحليل متقدم ونمذجة باستخدام Pandas و NumPy</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-chart-bar"></i></div>
+                    <div class="skill-info">
+                        <h4>Power BI</h4>
+                        <p class="lang-en">Executive Dashboards, DAX & Time Intelligence</p>
+                        <p class="lang-ar">لوحات تحكم تنفيذية ومقاييس DAX متقدمة</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-project-diagram"></i></div>
+                    <div class="skill-info">
+                        <h4>Data Modeling</h4>
+                        <p class="lang-en">Relational Architecture & Star Schema Design</p>
+                        <p class="lang-ar">تصميم العلاقات وبنية Star Schema الاحترافية</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                    <div class="skill-info">
+                        <h4>Machine Learning</h4>
+                        <p class="lang-en">Predictive Modeling & Statistical Forecasting</p>
+                        <p class="lang-ar">النماذج التنبؤية والتحليل الإحصائي</p>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-robot"></i></div>
+                    <div class="skill-info">
+                        <h4>Automation</h4>
+                        <p class="lang-en">End-to-End Reporting & Workflow Optimization</p>
+                        <p class="lang-ar">أتمتة التقارير الدورية وتحسين تدفقات العمل</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Timeline -->
+        <section id="experience">
+            <h2 class="heading" data-aos="fade-up"><span class="lang-en">Experience & <span>Education</span></span><span class="lang-ar">الخبرات و<span>التعليم</span></span></h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Freelance BI Developer & Excel Instructor</h3>
+                        <span>May 2023 - Present</span>
+                        <ul class="timeline-list lang-en">
+                            <li>Developed interactive Power BI dashboards for finance, sales, churn, and risk analysis.</li>
+                            <li>Automated reporting workflows for SMEs using Power Query and Excel, saving 60% of manual time.</li>
+                            <li>Built end-to-end BI solutions including ETL pipelines and Star Schema data modeling.</li>
+                        </ul>
+                        <ul class="timeline-list lang-ar">
+                            <li>تطوير لوحات تحكم تفاعلية عبر Power BI لتحليل القطاع المالي، المبيعات، وتسرب العملاء.</li>
+                            <li>أتمتة تدفقات عمل التقارير للشركات باستخدام Power Query و Excel، مما وفر 60% من الوقت اليدوي.</li>
+                            <li>بناء حلول ذكاء أعمال متكاملة تشمل عمليات ETL ونمذجة البيانات Star Schema.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Accountant | Canal Company For Electricity</h3>
+                        <span>Mar 2023 - Apr 2026</span>
+                        <ul class="timeline-list lang-en">
+                            <li>Engineered financial systems and document cycles using Advanced Excel & VBA.</li>
+                            <li>Developed automated tools with Power Query & VBA to reconcile monthly subscriptions & loans.</li>
+                            <li>Engineered periodic financial investment reports ensuring FRA compliance.</li>
+                            <li>Managed financial reporting (P&L, Balance Sheets) and automated bank reconciliations.</li>
+                        </ul>
+                        <ul class="timeline-list lang-ar">
+                            <li>هندسة النظم المالية والدورة المستندية باستخدام الإكسيل المتقدم و VBA.</li>
+                            <li>تطوير أدوات مؤتمتة عبر Power Query و VBA لتسوية الاشتراكات والقروض الشهرية.</li>
+                            <li>إعداد تقارير الاستثمار المالي الدورية لضمان التوافق مع متطلبات هيئة الرقابة المالية (FRA).</li>
+                            <li>إدارة التقارير المالية (قائمة الدخل، الميزانية) وأتمتة التسويات البنكية.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Business Analytics Diploma</h3>
+                        <span>DEBI, MCIT Egypt (2026)</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Data Analyst Specialist</h3>
+                        <span>DEPI, MCIT Egypt (2024)</span>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of Commerce (Accounting)</h3>
+                        <span>Suez Canal University (2016 - 2020)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Verified Certificates with Issuer Filter -->
+        <section id="certificates">
+            <h2 class="heading" data-aos="fade-up">
+                <span class="lang-en">Certificates & <span>Credentials</span></span>
+                <span class="lang-ar">الشهادات و<span>التطوير المهني</span></span>
+            </h2>
+
+            <div class="filter-buttons" data-aos="fade-up">
+                <button class="filter-btn cert-filter-btn active" data-filter="all">All (10)</button>
+                <button class="filter-btn cert-filter-btn" data-filter="cfi">CFI</button>
+                <button class="filter-btn cert-filter-btn" data-filter="microsoft">Microsoft</button>
+                <button class="filter-btn cert-filter-btn" data-filter="ibm">IBM</button>
+                <button class="filter-btn cert-filter-btn" data-filter="other">Meta / Michigan / Udacity / Educba</button>
+            </div>
+
+            <div class="certs-grid" data-aos="fade-up">
+                <div class="cert-card" data-issuer="cfi">
+                    <div class="cert-img"><img src="images/certificates/BICertificate.jpeg" alt="CFI BI Essentials" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Corporate Finance Institute (CFI)</span>
+                        <h3>BI Essentials for Finance Analysts</h3>
+                        <p class="lang-en">Gained advanced expertise in financial statement analysis, corporate valuation, and financial modeling.</p>
+                        <p class="lang-ar">إتقان تحليل القوائم المالية، تقييم الشركات، وبناء النماذج المالية المتقدمة.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/specialization/B9RFZ6Q6533C" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="other">
+                    <div class="cert-img"><img src="images/certificates/DatabaseCertificate.jpeg" alt="Meta Databases" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Meta</span>
+                        <h3>Introduction to Databases</h3>
+                        <p class="lang-en">Concepts and principles that underpin how relational databases work.</p>
+                        <p class="lang-ar">المفاهيم والمبادئ التي تقوم عليها آلية عمل قواعد البيانات العلائقية.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/verify/SFFQ8H9NSGJJ" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="cfi">
+                    <div class="cert-img"><img src="images/certificates/SQLCFI.jpeg" alt="CFI SQL" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Corporate Finance Institute (CFI)</span>
+                        <h3>SQL Fundamentals for Data Analysts</h3>
+                        <p class="lang-en">Validates proficiency in querying, extracting, and manipulating relational databases.</p>
+                        <p class="lang-ar">شهادة متخصصة في أساسيات لغة SQL لاستخراج وتنظيم البيانات الخام وتحويلها لرؤى عملية.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/verify/TVWJ4OAELF7G" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="other">
+                    <div class="cert-img"><img src="images/certificates/EducbaPython.png" alt="Educba Python" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Educba</span>
+                        <h3>NumPy & Pandas: Analyze & Transform Data</h3>
+                        <p class="lang-en">Focused on numerical operations, memory optimization, and cleaning Pandas DataFrames.</p>
+                        <p class="lang-ar">التركيز على العمليات الرقمية ومعالجة البيانات باستخدام مكتبات بايثون بكفاءة.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/verify/OTSVNE5ZLVOL" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="ibm">
+                    <div class="cert-img"><img src="images/certificates/Data AnalysisandVisualizationPython.jpeg" alt="IBM Data Viz" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">IBM</span>
+                        <h3>Data Visualization with Python</h3>
+                        <p class="lang-en">Implement data visualization techniques using Matplotlib, Seaborn, and Folium.</p>
+                        <p class="lang-ar">بناء وتصميم الرسوم البيانية التفاعلية بلغة Python لعرض نتائج تحليل البيانات بأسلوب مؤثر.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/verify/KDDMDIKLNOYX" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="ibm">
+                    <div class="cert-img"><img src="images/certificates/MLPython.png" alt="IBM ML" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">IBM</span>
+                        <h3>Machine Learning with Python</h3>
+                        <p class="lang-en">Key concepts, tools, and algorithms involved in supervised and unsupervised machine learning.</p>
+                        <p class="lang-ar">تغطية شاملة لمبادئ تعلم الآلة وتقنيات التعلم الموجه وغير الموجه.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/verify/S7OJ5BYAY9FK" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="microsoft">
+                    <div class="cert-img"><img src="images/certificates/ETLPowerBI.jpeg" alt="Microsoft ETL" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Microsoft</span>
+                        <h3>Extract, Transform and Load in Power BI</h3>
+                        <p class="lang-en">Configuring data sources, cleaning data for modeling, and managing queries via Advanced Editor.</p>
+                        <p class="lang-ar">تجهيز مصادر البيانات وتنظيفها وتعديل الأكواد عبر المحرر المتقدم في Power BI.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/verify/ZMQDH969XP9Z" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="other">
+                    <div class="cert-img"><img src="images/certificates/MechiganPython.png" alt="Michigan Python" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">University of Michigan</span>
+                        <h3>Programming for Everybody (Python)</h3>
+                        <p class="lang-en">Foundations of programming, data structures, and automation using Python.</p>
+                        <p class="lang-ar">أساسيات البرمجة، هياكل البيانات، والأتمتة باستخدام لغة بايثون.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/verify/BHZKJODXMYXM" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="microsoft">
+                    <div class="cert-img"><img src="images/certificates/Data AnalysisandVisualizationPowerBI.jpeg" alt="Microsoft Power BI Viz" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Microsoft</span>
+                        <h3>Data Analysis and Visualization</h3>
+                        <p class="lang-en">Designing accessible dashboards and seamlessly integrating effective visualizations.</p>
+                        <p class="lang-ar">تصميم تقارير ولوحات قيادة شمولية وتوظيفها بفاعلية لتحليل البيانات واستخلاص الرؤى.</p>
+                        <a href="https://www.coursera.org/account/accomplishments/verify/S6SVTWH05ZD0" target="_blank" rel="noopener" class="cert-btn"><i class="fas fa-certificate"></i> <span class="lang-en">View Certificate</span><span class="lang-ar">عرض الشهادة</span></a>
+                    </div>
+                </div>
+
+                <div class="cert-card" data-issuer="other">
+                    <div class="cert-img"><img src="images/certificates/UdacityCertificate.jpg" alt="Udacity Data Analysis" loading="lazy" decoding="async"></div>
+                    <div class="cert-info">
+                        <span class="cert-issuer">Udacity</span>
+                        <h3>Data Analysis Challenger Track</h3>
+                        <p class="lang-en">Practical problem-solving, data cleaning workflows, and visualization fundamentals.</p>
+                        <p class="lang-ar">حل المشكلات العملية، مسارات عمل تنظيف البيانات، وأساسيات التصور البصري.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community & YouTube -->
+        <section id="community">
+            <h2 class="heading" data-aos="fade-up"><span class="lang-en">Community & <span>Education</span></span><span class="lang-ar">المجتمع و<span>المحتوى التعليمي</span></span></h2>
+            <div class="community-layout" data-aos="fade-up">
+                <div class="brand-box">
+                    <h3>Data Matters by Ahmed Matter</h3>
+                    <p class="lang-en">Dedicated to empowering accountants and data enthusiasts. I create educational video content focused on Excel data cleaning, accounting automation, and financial reporting workflows.</p>
+                    <p class="lang-ar">مكرس لتمكين المحاسبين والمهتمين بالبيانات. أقدّم محتوى تعليمياً يركز على تنظيف البيانات في Excel، أتمتة العمليات المحاسبية، وتدفقات عمل التقارير المالية.</p>
+                    <div class="btn-group" style="margin-top: 22px;">
+                        <a href="https://www.facebook.com/share/g/183PorfArd/" target="_blank" rel="noopener" class="btn">
+                            <span class="lang-en">Join Facebook Community</span><span class="lang-ar">انضم لمجتمع فيسبوك</span>
+                        </a>
+                        <a href="diploma.html" class="btn btn-outline">
+                            <span class="lang-en">Excel Diploma</span><span class="lang-ar">دبلومة الإكسيل</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="video-grid">
+                    <div class="video-wrapper">
+                        <a href="https://youtu.be/-IGLcyvVgZs?si=q1VdQD87L2uTt__Z" target="_blank" rel="noopener" class="video-link">
+                            <img src="images/youtube/Sumif.png" alt="Grouping Functions Tutorial" class="video-thumbnail" loading="lazy" decoding="async">
+                            <i class="fab fa-youtube play-icon"></i>
+                        </a>
+                    </div>
+                    <div class="video-wrapper">
+                        <a href="https://youtu.be/E1hDbyZJvoQ?si=IV0X3R2r_TRn4bqy" target="_blank" rel="noopener" class="video-link">
+                            <img src="images/youtube/Lookup.png" alt="Lookup Functions Tutorial" class="video-thumbnail" loading="lazy" decoding="async">
+                            <i class="fab fa-youtube play-icon"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Multi-Page Site Footer -->
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Ahmed<span> Matter</span></a>
+                <p class="lang-en">Financial Data Analyst, Business Intelligence Developer & Practical Excel Instructor. Transforming raw numbers into executive decisions.</p>
+                <p class="lang-ar">محلل بيانات مالية، مطور ذكاء أعمال (BI)، ومدرب إكسيل عملي. أحوّل الأرقام الخام إلى قرارات تنفيذية واضحة.</p>
+                <div class="footer-socials">
+                    <a href="https://linkedin.com/in/ahmedmatter98" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/AhmedMatter98" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://wa.me/201228607239" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.youtube.com/@Ahmed_Matter" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="lang-en">Navigation</h4>
+                <h4 class="lang-ar">روابط سريعة</h4>
+                <ul>
+                    <li><a href="index.html"><span class="lang-en">Home</span><span class="lang-ar">الرئيسية</span></a></li>
+                    <li><a href="projects.html"><span class="lang-en">Projects & Case Studies</span><span class="lang-ar">المشاريع ودراسات الحالة</span></a></li>
+                    <li><a href="diploma.html"><span class="lang-en">Matter Retail Excel Diploma</span><span class="lang-ar">دبلومة الإكسيل العملي (Matter Retail)</span></a></li>
+                    <li><a href="about.html"><span class="lang-en">About, Experience & Certs</span><span class="lang-ar">عني والخبرات والشهادات</span></a></li>
+                    <li><a href="contact.html"><span class="lang-en">Contact & Feedback</span><span class="lang-ar">التواصل والتقييم</span></a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-col">
+                <h4 class="lang-en">Direct Contact</h4>
+                <h4 class="lang-ar">تواصل مباشر</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/201228607239" target="_blank" rel="noopener">+20 1228607239</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:ahmedmatter.ba@gmail.com">ahmedmatter.ba@gmail.com</a></li>
+                    <li><i class="fas fa-map-marker-alt"></i> <span class="lang-en">Ismailia, Egypt</span><span class="lang-ar">الإسماعيلية، مصر</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="lang-en">&copy; 2026 Ahmed Matter. All Rights Reserved. Fast PWA — works offline after first visit.</p>
+            <p class="lang-ar">&copy; 2026 م. أحمد مطر. جميع الحقوق محفوظة. الموقع سريع ويعمل دون إنترنت بعد أول زيارة.</p>
+        </div>
+        <button id="back-to-top" title="Go to top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    </footer>
+
+    <!-- Floating Data Quotes Widget -->
+    <div class="quote-widget-container">
+        <button id="toggle-quote-btn" class="toggle-quote-btn" title="Data Insights" aria-label="Toggle Data Insights">
+            <i class="fas fa-lightbulb"></i>
+        </button>
+        <div id="quote-popup" class="quote-popup">
+            <button id="close-quote-btn" class="close-quote-btn" aria-label="Close Quote">&times;</button>
+            <i class="fas fa-quote-left quote-icon-popup"></i>
+            <div class="quote-content-popup">
+                <p id="popup-text" class="popup-text"></p>
+                <h4 id="popup-author" class="popup-author"></h4>
+                <div class="popup-example">
+                    <strong id="popup-label"></strong>
+                    <span id="popup-example-text"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
