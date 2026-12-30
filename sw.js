@@ -1,4 +1,4 @@
-const CACHE_NAME = "ahmed-matter-darkmatter-v1";
+const CACHE_NAME = "ahmed-matter-darkmatter-v2";
 const CORE_ASSETS = [
     "./",
     "./index.html",
