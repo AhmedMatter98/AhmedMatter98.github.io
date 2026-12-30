@@ -699,42 +699,167 @@ body[lang="ar"] .close-btn { right: auto; left: -14px; }
 .theme-lab-close:hover { color: var(--heading-color); }
 
 /* ==========================================================================
-   Responsive Media Queries
+   Responsive Media Queries (100% Mobile-First & Fixed Navbar)
    ========================================================================== */
 @media (max-width: 991px) {
-    .home { flex-direction: column-reverse; text-align: center; justify-content: center; min-height: auto; padding-top: 110px; }
+    /* تثبيت الهيدر وتفعيل قائمة الموبايل مبكراً من التابلت فما دون */
+    .navbar {
+        padding: 12px 4%;
+        gap: 8px;
+    }
+    .logo {
+        font-size: 20px;
+        flex-shrink: 0;
+    }
+    .nav-controls {
+        gap: 6px;
+        flex-shrink: 0;
+    }
+    .nav-controls button {
+        padding: 6px 9px;
+        font-size: 13px;
+    }
+    .menu-btn {
+        display: inline-flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        padding: 0 !important;
+        font-size: 18px !important;
+        background: var(--accent-soft) !important;
+        border-color: var(--accent-border) !important;
+        color: var(--heading-color) !important;
+    }
+
+    /* قائمة منسدلة واضحة 100% بدون الاعتماد على left: -100% */
+    .nav-links {
+        position: fixed;
+        top: 64px;
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-height: calc(100vh - 64px);
+        overflow-y: auto;
+        background: var(--second-bg-color);
+        border-bottom: 1px solid var(--accent-border);
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 16px;
+        gap: 12px;
+        z-index: 999;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-12px);
+        transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+    }
+    .nav-links.active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+    .nav-links li a {
+        margin: 0;
+        padding: 10px 16px;
+        width: 100%;
+        justify-content: center;
+        font-size: 16px;
+        border-radius: 10px;
+    }
+    .nav-links li a::after { display: none; }
+
+    /* ضبط الأقسام على الشاشات المتوسطة */
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+        min-height: auto;
+        padding-top: 100px;
+        gap: 28px;
+    }
     .home-text p { margin: 14px auto 22px; }
     .social-links, .btn-group { justify-content: center; }
-    .img-box { width: 280px; height: 280px; }
-    .home-text h1 { font-size: 42px; }
-    .community-layout, .footer-grid { grid-template-columns: 1fr; }
-    .modal-layout { flex-direction: column; }
-    .modal-iframe-container { flex: 1; min-height: 300px; }
-}
-@media (max-width: 768px) {
-    section { padding: 90px 5% 45px; }
-    .heading { font-size: 32px; margin-bottom: 36px; }
-    .about-bio { flex-direction: column; }
-    .menu-btn { display: inline-flex !important; }
-    .nav-links {
-        position: absolute; top: 100%; left: -100%; width: 100%; background: var(--nav-bg);
-        backdrop-filter: blur(16px); flex-direction: column; padding: 20px 0;
-        border-bottom: 1px solid var(--card-border); transition: 0.35s ease; gap: 14px;
+    .img-box {
+        width: min(260px, 68vw);
+        height: min(260px, 68vw);
     }
-    .nav-links.active { left: 0; }
-    body[lang="ar"] .nav-links { right: -100%; left: auto; }
-    body[lang="ar"] .nav-links.active { right: 0; left: auto; }
+    .home-text h1 { font-size: 38px; }
+    .home-text h3 { font-size: 22px; }
+    .community-layout, .footer-grid { grid-template-columns: 1fr; }
+    .modal-content {
+        width: 96%;
+        height: 92vh;
+        margin: 4vh auto;
+        padding: 14px;
+        overflow-y: auto;
+    }
+    .modal-layout { flex-direction: column; height: auto; }
+    .modal-iframe-container { flex: none; height: 280px; }
+    .close-btn { top: 10px; right: 10px; }
+    body[lang="ar"] .close-btn { right: auto; left: 10px; }
+}
+
+@media (max-width: 768px) {
+    /* حل مشكلة اهتزاز الخلفية على هواتف iOS و Android */
+    body { background-attachment: scroll; }
+
+    section { padding: 78px 4% 40px; }
+    .heading { font-size: 28px; margin-bottom: 30px; }
+    .section-subtitle { margin: -22px auto 30px; font-size: 14.5px; }
+    .about-bio { flex-direction: column; }
+
+    /* منع أي تجاوز أفقي (Overflow) في كل الـ Grids على الهواتف */
+    .projects-grid,
+    .certs-grid,
+    .skills-grid,
+    .services-grid,
+    .testimonials-grid,
+    .about-metrics {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .projects-grid > *,
+    .certs-grid > *,
+    .contact-container > * {
+        min-width: 0;
+    }
+
+    /* ضبط الـ Timeline */
     .timeline::after { left: 18px; }
     body[lang="ar"] .timeline::after { right: 18px; left: auto; margin-right: 0; }
-    .timeline-item { width: 100%; padding-left: 52px; padding-right: 0; left: 0 !important; }
-    body[lang="ar"] .timeline-item { padding-right: 52px; padding-left: 0; right: 0 !important; }
+    .timeline-item { width: 100%; padding: 12px 0 12px 46px; left: 0 !important; }
+    body[lang="ar"] .timeline-item { padding: 12px 46px 12px 0; right: 0 !important; }
     .timeline-dot { left: 9px !important; right: auto !important; }
     body[lang="ar"] .timeline-dot { right: 9px !important; left: auto !important; }
+
+    /* ضبط فورم التواصل والبطاقات */
+    .contact-container { padding: 24px 16px; gap: 24px; }
+    .contact-info-panel, .contact-form { min-width: 0; width: 100%; }
+    .contact-info-panel li { word-break: break-word; font-size: 14.5px; }
+    .brand-box { padding: 24px 18px; }
+    .feedback-slider-container { height: 250px; }
+
+    /* إخفاء الأشرطة الجانبية وتقليص الأزرار العائمة على الموبايل */
     .floating-socials { display: none; }
-    .feedback-slider-container { height: 280px; }
-    .contact-container { padding: 26px 18px; }
-    .quote-popup { width: 280px; }
-    .theme-lab-bar { bottom: 12px; padding: 6px 10px; border-radius: 16px; }
-    .theme-lab-title { display: none; }
-    #back-to-top, .quote-widget-container { bottom: 72px; }
+    .quote-popup { width: min(290px, calc(100vw - 32px)); }
+    #back-to-top { bottom: 18px; left: 16px; width: 40px; height: 40px; }
+    body[lang="ar"] #back-to-top { left: auto; right: 16px; }
+    .quote-widget-container { bottom: 18px; right: 16px; }
+    body[lang="ar"] .quote-widget-container { right: auto; left: 16px; }
+}
+
+@media (max-width: 420px) {
+    /* ضمان عدم خروج زر القائمة أبداً على الهواتف الصغيرة جداً (320px–420px) */
+    .logo { font-size: 17px; }
+    .pwa-install-btn span { display: none; }
+    .nav-controls button { padding: 5px 8px; font-size: 12px; }
+    .home-text h1 { font-size: 32px; }
+    .btn { width: 100%; justify-content: center; padding: 11px 18px; font-size: 14px; }
 }
