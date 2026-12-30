@@ -76,12 +76,30 @@
         });
     }
 
-    // 4. Mobile Menu Toggle
+   // 4. Mobile Menu Toggle (With Icon Switch & Outside-Click Close)
     const menuBtn = document.querySelector(".menu-btn");
     if (menuBtn && navLinks) {
-        menuBtn.addEventListener("click", () => navLinks.classList.toggle("active"));
+        const setMenuState = (open) => {
+            navLinks.classList.toggle("active", open);
+            menuBtn.innerHTML = open
+                ? '<i class="fas fa-times"></i>'
+                : '<i class="fas fa-bars"></i>';
+            menuBtn.setAttribute("aria-expanded", String(open));
+        };
+
+        menuBtn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            setMenuState(!navLinks.classList.contains("active"));
+        });
+
         navLinks.querySelectorAll("a").forEach(a => {
-            a.addEventListener("click", () => navLinks.classList.remove("active"));
+            a.addEventListener("click", () => setMenuState(false));
+        });
+
+        document.addEventListener("click", (e) => {
+            if (navLinks.classList.contains("active") && !navLinks.contains(e.target) && !menuBtn.contains(e.target)) {
+                setMenuState(false);
+            }
         });
     }
 
